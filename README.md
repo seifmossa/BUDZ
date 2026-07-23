@@ -61,11 +61,18 @@ Then open:
 
 The dev OTP is returned in the login response (mock mode), so you can sign in without SMS.
 
-## Deploy (Railway)
+## Deploy to a live URL (Railway)
 
-`Procfile` + `railway.json` are included. Set env vars from `.env.example`; provide
-`DATABASE_URL` (Postgres) in prod. Start command:
-`gunicorn "backend.app:create_app()" --bind 0.0.0.0:$PORT`.
+Get a shareable `https://…` link with **zero database setup** — no CLI, all in the Railway web
+UI. Full click-by-click walkthrough: **[`docs/DEPLOY_RAILWAY.md`](docs/DEPLOY_RAILWAY.md)**.
+
+Short version: railway.app → **New Project → Deploy from GitHub repo** → `seifmossa/BUDZ` →
+set branch to `claude/budz-app-strategy-qxroxs` → add a `SECRET_KEY` variable → **Generate
+Domain**. Railway uses the included `Procfile` / `railway.json`
+(`gunicorn "backend.app:create_app()" --bind 0.0.0.0:$PORT`) and pins Python via
+`.python-version`. The app auto-seeds demo data on first boot (`SEED_ON_BOOT=true`), so the
+dashboard is never blank. Add a Railway Postgres later for persistence — the app picks up
+`DATABASE_URL` with no code change.
 
 ## Status
 

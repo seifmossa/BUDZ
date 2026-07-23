@@ -29,6 +29,16 @@ def create_app():
 
     init_db()
 
+    # On a fresh deploy the DB is empty; seed demo data so the dashboard/app aren't
+    # blank. Idempotent (no-op once data exists) and never fatal to boot.
+    if Config.SEED_ON_BOOT:
+        try:
+            from backend import seed
+            if seed.ensure_seed():
+                app.logger.info("Seeded demo data on boot (DB was empty).")
+        except Exception as exc:  # pragma: no cover - defensive
+            app.logger.warning("Boot seed skipped: %s", exc)
+
     for bp in (menu_bp, auth_bp, orders_bp, loyalty_bp, dashboard_bp):
         app.register_blueprint(bp, url_prefix="/api")
 

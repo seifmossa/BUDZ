@@ -31,6 +31,9 @@ class Config:
     # Adapter selection
     USE_MOCK = _as_bool(os.environ.get("USE_MOCK"), default=True)
 
+    # Seed demo data on boot when the DB is empty (so a fresh deploy isn't blank).
+    SEED_ON_BOOT = _as_bool(os.environ.get("SEED_ON_BOOT"), default=True)
+
     # Foodics
     FOODICS_BASE_URL = os.environ.get("FOODICS_BASE_URL", "https://api-sandbox.foodics.com/v5")
     FOODICS_API_TOKEN = os.environ.get("FOODICS_API_TOKEN", "")

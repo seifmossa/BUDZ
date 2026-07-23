@@ -1,7 +1,11 @@
-"""Seed the dev database with demo users + orders so the dashboard and app
-history are meaningful out of the box.
+"""Seed the database with demo users + orders so the dashboard and app history
+are meaningful out of the box.
 
-Run:  python -m backend.seed   (or  python backend/seed.py)
+Two entry points:
+- ``run()``          — drop + recreate + populate. Used by ``python -m backend.seed``
+                       for a clean local reset.
+- ``ensure_seed()``  — idempotent, non-destructive. Populates demo data only if the
+                       DB is empty. Called on boot (Railway) so a fresh deploy isn't blank.
 
 Menu data is not seeded into Postgres — it comes from the Foodics adapter
 (source of truth). This only creates BUDZ-side data.
@@ -18,13 +22,8 @@ CHANNELS = ["app", "app", "app", "app", "talabat", "elmenus", "pos"]  # app-weig
 METHODS = ["card", "wallet", "instapay", "cash"]
 
 
-def run():
-    # Fresh start for a clean demo.
-    Base.metadata.drop_all(engine)
-    init_db()
-    db = SessionLocal()
-
-    # Demo users
+def _populate(db):
+    """Create the demo dataset in an existing, empty session/DB."""
     users = []
     names = ["Nour", "Omar", "Salma", "Youssef", "Layla", "Karim", "Hana", "Tarek"]
     for i, nm in enumerate(names):
@@ -77,7 +76,29 @@ def run():
     db.add(Content(kind="reel", title="How we pull our espresso ☕", active=True))
 
     db.commit()
-    print(f"Seeded {len(users)} users, 220 orders, 3 subscriptions.")
+    return len(users)
+
+
+def run():
+    """Destructive reset for local development: drop, recreate, populate."""
+    Base.metadata.drop_all(engine)
+    init_db()
+    db = SessionLocal()
+    n = _populate(db)
+    print(f"Seeded {n} users, 220 orders, 3 subscriptions.")
+
+
+def ensure_seed():
+    """Non-destructive: seed demo data only if the DB has no users.
+
+    Safe to call on every boot. Returns True if it seeded, False if it was a no-op.
+    """
+    init_db()  # make sure tables exist
+    db = SessionLocal()
+    if db.query(User).count() > 0:
+        return False
+    _populate(db)
+    return True
 
 
 if __name__ == "__main__":
