@@ -1,0 +1,44 @@
+/* ==========================================================================
+   BUDZ Design Tokens — single source of truth for the brand system.
+   [GAP] Confirm exact hex / fonts / logo with owner (docs/05).
+   ========================================================================== */
+:root {
+  /* Brand palette */
+  --coral: #E86A4F;
+  --coral-dark: #D2543B;
+  --coral-soft: #F4A08C;
+  --cream: #F9EAE4;
+  --cream-deep: #F2DCD2;
+  --ink: #1B1B1B;
+  --ink-soft: #4A4340;
+
+  /* Semantic */
+  --bg: var(--cream);
+  --surface: #FFFFFF;
+  --surface-2: #FFF7F3;
+  --text: var(--ink);
+  --text-muted: #8A7F7A;
+  --primary: var(--coral);
+  --primary-contrast: #FFFFFF;
+  --success: #2E9E6B;
+  --line: #EAD9D0;
+
+  /* Radii — big, rounded, bubbly */
+  --r-sm: 12px;
+  --r-md: 18px;
+  --r-lg: 26px;
+  --r-xl: 34px;
+  --r-pill: 999px;
+
+  /* Spacing */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px;
+  --s-5: 24px; --s-6: 32px; --s-7: 48px;
+
+  /* Shadows */
+  --shadow: 0 8px 24px rgba(27, 27, 27, 0.08);
+  --shadow-lg: 0 16px 40px rgba(210, 84, 59, 0.18);
+
+  /* Type */
+  --font: "Poppins", "Baloo 2", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-ar: "Cairo", "Tajawal", system-ui, sans-serif;
+}

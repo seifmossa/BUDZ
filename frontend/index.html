@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+  <title>BUDZ</title>
+  <meta name="theme-color" content="#E86A4F" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Cairo:wght@400;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/app.css" />
+</head>
+<body>
+  <!-- App shell; screens are rendered into #app by js/app.js -->
+  <div id="app"></div>
+
+  <!-- Cart floating button -->
+  <button class="cart-fab" id="cartFab" onclick="BUDZ.openCart()">
+    <span id="cartCount">0 items</span>
+    <span id="cartTotal">EGP 0</span>
+  </button>
+
+  <!-- Bottom navigation -->
+  <nav class="bottomnav">
+    <button class="navbtn active" data-nav="home" onclick="BUDZ.go('home')"><span class="ic">🏠</span>Home</button>
+    <button class="navbtn" data-nav="menu" onclick="BUDZ.go('menu')"><span class="ic">📋</span>Menu</button>
+    <button class="navbtn" data-nav="orders" onclick="BUDZ.go('orders')"><span class="ic">🧾</span>Orders</button>
+    <button class="navbtn" data-nav="account" onclick="BUDZ.go('account')"><span class="ic">👤</span>Account</button>
+  </nav>
+
+  <!-- Bottom sheet (customization / cart / checkout) -->
+  <div class="sheet-backdrop" id="backdrop" onclick="BUDZ.closeSheet()"></div>
+  <div class="sheet" id="sheet" style="display:none"></div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("/service-worker.js").catch(() => {});
+    }
+  </script>
+</body>
+</html>

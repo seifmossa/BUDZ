@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BUDZ — Owner Dashboard</title>
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <!-- Chart.js vendored locally so the dashboard works in restricted networks / offline. -->
+  <script src="/dashboard/vendor/chart.umd.min.js"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--font, system-ui); background: var(--cream); color: var(--ink); padding: 24px; }
+    .head { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+    .head .wordmark { font-weight: 800; font-size: 28px; color: var(--coral); }
+    .head .wordmark span { color: var(--ink); }
+    .head .tag { background: var(--ink); color: #fff; padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .kpi { background: #fff; border-radius: 20px; padding: 20px; box-shadow: 0 8px 24px rgba(27,27,27,.06); }
+    .kpi .label { color: #8A7F7A; font-size: 13px; font-weight: 600; }
+    .kpi .value { font-size: 30px; font-weight: 800; margin-top: 6px; color: var(--ink); }
+    .kpi .value.coral { color: var(--coral); }
+    .kpi .hint { font-size: 12px; color: #8A7F7A; margin-top: 4px; }
+    .charts { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .card { background: #fff; border-radius: 20px; padding: 20px; box-shadow: 0 8px 24px rgba(27,27,27,.06); }
+    .card h3 { font-size: 15px; margin-bottom: 12px; }
+    .card canvas { max-height: 260px; }
+    @media (max-width: 720px) { .charts { grid-template-columns: 1fr; } }
+    .footnote { color: #8A7F7A; font-size: 12px; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <div class="head">
+    <div class="wordmark">BU<span>DZ</span></div>
+    <span class="tag">Owner Dashboard</span>
+    <span class="tag" style="background:var(--coral)" id="mockTag">demo data</span>
+  </div>
+
+  <div class="grid" id="kpis"></div>
+
+  <div class="charts">
+    <div class="card"><h3>Order channel mix — app vs aggregators</h3><canvas id="channelChart"></canvas></div>
+    <div class="card"><h3>Revenue by channel (EGP)</h3><canvas id="revChart"></canvas></div>
+    <div class="card"><h3>Daypart mix (AM coffee vs PM pizza)</h3><canvas id="daypartChart"></canvas></div>
+    <div class="card"><h3>KPI targets vs actual</h3><canvas id="targetChart"></canvas></div>
+  </div>
+
+  <p class="footnote">Metrics aggregate BUDZ order metadata from the experience layer. Menu, orders and inventory remain in Foodics (source of truth). See docs/02_Strategy.md for KPI definitions.</p>
+
+  <script src="/dashboard/js/dashboard.js"></script>
+</body>
+</html>

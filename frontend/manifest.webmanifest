@@ -1,0 +1,16 @@
+{
+  "name": "BUDZ — Pizza & Coffee",
+  "short_name": "BUDZ",
+  "description": "Order-ahead coffee, matcha & Neapolitan pizza in Maadi.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F9EAE4",
+  "theme_color": "#E86A4F",
+  "orientation": "portrait",
+  "lang": "en",
+  "dir": "auto",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

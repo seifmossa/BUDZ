@@ -1,0 +1,106 @@
+{
+  "_note": "Representative sample of the ~150-SKU BUDZ menu. Prices in EGP, tax-inclusive. Replace with a real Foodics export before launch (see docs/05).",
+  "categories": [
+    {
+      "category": "Hot Coffee",
+      "category_ar": "قهوة ساخنة",
+      "daypart": ["am", "all"],
+      "items": [
+        {"id": "hc-espresso", "name_en": "Espresso", "name_ar": "إسبريسو", "price": 80, "tags": ["classic"], "image": "☕", "modifiers": [{"name_en": "Shots", "type": "single", "options": [{"name_en": "Single", "price": 0}, {"name_en": "Double", "price": 20}]}]},
+        {"id": "hc-flatwhite", "name_en": "Flat White", "name_ar": "فلات وايت", "price": 110, "tags": ["bestseller"], "image": "☕", "modifiers": [{"name_en": "Milk", "type": "single", "options": [{"name_en": "Full-fat", "price": 0}, {"name_en": "Oat", "price": 20}, {"name_en": "Almond", "price": 20}, {"name_en": "Coconut", "price": 20}, {"name_en": "Soy", "price": 15}, {"name_en": "Lactose-free", "price": 15}]}, {"name_en": "Add flavor", "type": "multi", "options": [{"name_en": "Vanilla", "price": 30}, {"name_en": "Caramel", "price": 35}, {"name_en": "Hazelnut", "price": 40}]}]},
+        {"id": "hc-cappuccino", "name_en": "Cappuccino", "name_ar": "كابتشينو", "price": 105, "tags": [], "image": "☕", "modifiers": [{"name_en": "Milk", "type": "single", "options": [{"name_en": "Full-fat", "price": 0}, {"name_en": "Oat", "price": 20}, {"name_en": "Almond", "price": 20}]}]},
+        {"id": "hc-latte", "name_en": "Caffè Latte", "name_ar": "لاتيه", "price": 115, "tags": ["bestseller"], "image": "☕", "modifiers": [{"name_en": "Milk", "type": "single", "options": [{"name_en": "Full-fat", "price": 0}, {"name_en": "Oat", "price": 20}, {"name_en": "Almond", "price": 20}, {"name_en": "Coconut", "price": 20}]}, {"name_en": "Add flavor", "type": "multi", "options": [{"name_en": "Vanilla", "price": 30}, {"name_en": "Caramel", "price": 35}, {"name_en": "Hazelnut", "price": 40}]}]},
+        {"id": "hc-spanishlatte", "name_en": "Spanish Latte", "name_ar": "سبانيش لاتيه", "price": 130, "tags": ["popular"], "image": "☕", "modifiers": [{"name_en": "Milk", "type": "single", "options": [{"name_en": "Full-fat", "price": 0}, {"name_en": "Oat", "price": 20}]}]},
+        {"id": "hc-mocha", "name_en": "Mocha", "name_ar": "موكا", "price": 135, "tags": [], "image": "☕", "modifiers": []}
+      ]
+    },
+    {
+      "category": "Iced Coffee",
+      "category_ar": "قهوة مثلجة",
+      "daypart": ["am", "all"],
+      "items": [
+        {"id": "ic-icedlatte", "name_en": "Iced Latte", "name_ar": "آيس لاتيه", "price": 120, "tags": ["bestseller"], "image": "🧊", "modifiers": [{"name_en": "Milk", "type": "single", "options": [{"name_en": "Full-fat", "price": 0}, {"name_en": "Oat", "price": 20}, {"name_en": "Almond", "price": 20}, {"name_en": "Coconut", "price": 20}]}, {"name_en": "Add flavor", "type": "multi", "options": [{"name_en": "Vanilla", "price": 30}, {"name_en": "Caramel", "price": 35}, {"name_en": "Hazelnut", "price": 40}]}]},
+        {"id": "ic-icedspanish", "name_en": "Iced Spanish Latte", "name_ar": "آيس سبانيش لاتيه", "price": 140, "tags": ["popular"], "image": "🧊", "modifiers": [{"name_en": "Milk", "type": "single", "options": [{"name_en": "Full-fat", "price": 0}, {"name_en": "Oat", "price": 20}]}]},
+        {"id": "ic-coldbrew", "name_en": "Cold Brew", "name_ar": "كولد برو", "price": 130, "tags": [], "image": "🧊", "modifiers": []},
+        {"id": "ic-icedamericano", "name_en": "Iced Americano", "name_ar": "آيس أمريكانو", "price": 95, "tags": [], "image": "🧊", "modifiers": []}
+      ]
+    },
+    {
+      "category": "Matcha",
+      "category_ar": "ماتشا",
+      "daypart": ["am", "all"],
+      "items": [
+        {"id": "mt-icedmatcha", "name_en": "Iced Matcha Latte", "name_ar": "آيس ماتشا لاتيه", "price": 165, "tags": ["bestseller"], "image": "🍵", "modifiers": [{"name_en": "Milk", "type": "single", "options": [{"name_en": "Full-fat", "price": 0}, {"name_en": "Oat", "price": 20}, {"name_en": "Coconut", "price": 20}, {"name_en": "Almond", "price": 20}]}, {"name_en": "Add flavor", "type": "multi", "options": [{"name_en": "Vanilla", "price": 30}, {"name_en": "Strawberry", "price": 35}]}]},
+        {"id": "mt-strawmatcha", "name_en": "Strawberry Matcha", "name_ar": "ماتشا فراولة", "price": 185, "tags": ["popular", "instagrammable"], "image": "🍵", "modifiers": [{"name_en": "Milk", "type": "single", "options": [{"name_en": "Full-fat", "price": 0}, {"name_en": "Oat", "price": 20}, {"name_en": "Coconut", "price": 20}]}]},
+        {"id": "mt-hotmatcha", "name_en": "Hot Matcha Latte", "name_ar": "ماتشا لاتيه ساخن", "price": 160, "tags": [], "image": "🍵", "modifiers": [{"name_en": "Milk", "type": "single", "options": [{"name_en": "Full-fat", "price": 0}, {"name_en": "Oat", "price": 20}]}]},
+        {"id": "mt-blueberry", "name_en": "Blueberry Matcha", "name_ar": "ماتشا بلوبيري", "price": 195, "tags": ["new"], "image": "🍵", "modifiers": []},
+        {"id": "mt-signature", "name_en": "BUDZ Signature Matcha", "name_ar": "ماتشا بدز", "price": 210, "tags": ["signature"], "image": "🍵", "modifiers": []}
+      ]
+    },
+    {
+      "category": "Pizza",
+      "category_ar": "بيتزا",
+      "daypart": ["pm"],
+      "items": [
+        {"id": "pz-margherita", "name_en": "Margherita", "name_ar": "مارغريتا", "price": 350, "tags": ["classic"], "image": "🍕", "modifiers": [{"name_en": "Crust", "type": "single", "options": [{"name_en": "Neapolitan", "price": 0}, {"name_en": "Gluten-free", "price": 40}]}, {"name_en": "Extras", "type": "multi", "options": [{"name_en": "Extra mozzarella", "price": 45}, {"name_en": "Basil", "price": 15}]}]},
+        {"id": "pz-truffle", "name_en": "Truffle Mushroom", "name_ar": "ترافل ومشروم", "price": 440, "tags": ["signature", "bestseller"], "image": "🍕", "modifiers": [{"name_en": "Crust", "type": "single", "options": [{"name_en": "Neapolitan", "price": 0}, {"name_en": "Gluten-free", "price": 40}]}, {"name_en": "Extras", "type": "multi", "options": [{"name_en": "Extra truffle", "price": 60}, {"name_en": "Rocket", "price": 20}]}]},
+        {"id": "pz-pepperoni", "name_en": "Pepperoni", "name_ar": "بيبروني", "price": 390, "tags": ["popular"], "image": "🍕", "modifiers": [{"name_en": "Crust", "type": "single", "options": [{"name_en": "Neapolitan", "price": 0}, {"name_en": "Gluten-free", "price": 40}]}, {"name_en": "Extras", "type": "multi", "options": [{"name_en": "Extra pepperoni", "price": 50}, {"name_en": "Chili honey", "price": 25}]}]},
+        {"id": "pz-quattro", "name_en": "Quattro Formaggi", "name_ar": "أربع أجبان", "price": 410, "tags": [], "image": "🍕", "modifiers": [{"name_en": "Crust", "type": "single", "options": [{"name_en": "Neapolitan", "price": 0}, {"name_en": "Gluten-free", "price": 40}]}]},
+        {"id": "pz-diavola", "name_en": "Diavola", "name_ar": "ديافولا", "price": 400, "tags": ["spicy"], "image": "🍕", "modifiers": [{"name_en": "Crust", "type": "single", "options": [{"name_en": "Neapolitan", "price": 0}, {"name_en": "Gluten-free", "price": 40}]}]}
+      ]
+    },
+    {
+      "category": "Breakfast",
+      "category_ar": "فطار",
+      "daypart": ["am"],
+      "items": [
+        {"id": "bf-eggsandwich", "name_en": "Egg & Cheese Sandwich", "name_ar": "ساندويتش بيض وجبنة", "price": 160, "tags": ["breakfast"], "image": "🥪", "modifiers": [{"name_en": "Add", "type": "multi", "options": [{"name_en": "Turkey", "price": 40}, {"name_en": "Avocado", "price": 45}]}]},
+        {"id": "bf-avotoast", "name_en": "Avocado Toast", "name_ar": "أفوكادو توست", "price": 195, "tags": ["popular"], "image": "🥑", "modifiers": [{"name_en": "Add", "type": "multi", "options": [{"name_en": "Poached egg", "price": 30}, {"name_en": "Feta", "price": 25}]}]},
+        {"id": "bf-shakshuka", "name_en": "Shakshuka", "name_ar": "شكشوكة", "price": 175, "tags": [], "image": "🍳", "modifiers": []},
+        {"id": "bf-pancakes", "name_en": "Buttermilk Pancakes", "name_ar": "بان كيك", "price": 185, "tags": [], "image": "🥞", "modifiers": []}
+      ]
+    },
+    {
+      "category": "Bakery & Desserts",
+      "category_ar": "مخبوزات وحلويات",
+      "daypart": ["all"],
+      "items": [
+        {"id": "bk-croissant", "name_en": "Butter Croissant", "name_ar": "كرواسون", "price": 90, "tags": [], "image": "🥐", "modifiers": []},
+        {"id": "bk-paincho", "name_en": "Pain au Chocolat", "name_ar": "بان أو شوكولا", "price": 105, "tags": ["popular"], "image": "🥐", "modifiers": []},
+        {"id": "bk-cookie", "name_en": "Brown Butter Cookie", "name_ar": "كوكيز", "price": 75, "tags": ["bestseller"], "image": "🍪", "modifiers": []},
+        {"id": "bk-cheesecake", "name_en": "Basque Cheesecake", "name_ar": "تشيز كيك", "price": 145, "tags": ["signature"], "image": "🍰", "modifiers": []},
+        {"id": "bk-tiramisu", "name_en": "Tiramisu", "name_ar": "تيراميسو", "price": 155, "tags": [], "image": "🍰", "modifiers": []}
+      ]
+    },
+    {
+      "category": "Lemonades & Mojitos",
+      "category_ar": "ليموناضة وموهيتو",
+      "daypart": ["all"],
+      "items": [
+        {"id": "lm-classic", "name_en": "Classic Lemonade", "name_ar": "ليموناضة", "price": 85, "tags": [], "image": "🍋", "modifiers": []},
+        {"id": "lm-mint", "name_en": "Mint Lemonade", "name_ar": "ليمون بالنعناع", "price": 95, "tags": ["popular"], "image": "🍋", "modifiers": []},
+        {"id": "lm-passion", "name_en": "Passionfruit Mojito", "name_ar": "موهيتو باشون", "price": 110, "tags": ["summery"], "image": "🍹", "modifiers": []},
+        {"id": "lm-berry", "name_en": "Berry Mojito", "name_ar": "موهيتو توت", "price": 110, "tags": [], "image": "🍹", "modifiers": []}
+      ]
+    },
+    {
+      "category": "BUDZ X MOVE (Protein)",
+      "category_ar": "بدز إكس موف",
+      "daypart": ["am", "all"],
+      "items": [
+        {"id": "mv-proteinshake", "name_en": "Protein Coffee Shake", "name_ar": "بروتين شيك قهوة", "price": 175, "tags": ["fitness"], "image": "💪", "modifiers": [{"name_en": "Protein", "type": "single", "options": [{"name_en": "Whey", "price": 0}, {"name_en": "Vegan", "price": 20}]}]},
+        {"id": "mv-matchaprotein", "name_en": "Matcha Protein", "name_ar": "ماتشا بروتين", "price": 195, "tags": ["fitness"], "image": "💪", "modifiers": []},
+        {"id": "mv-proteinbowl", "name_en": "Protein Overnight Oats", "name_ar": "أوفرنايت أوتس", "price": 165, "tags": [], "image": "💪", "modifiers": []}
+      ]
+    },
+    {
+      "category": "Retail Coffee Beans",
+      "category_ar": "بن للبيع",
+      "daypart": ["all"],
+      "items": [
+        {"id": "rt-house250", "name_en": "BUDZ House Blend 250g", "name_ar": "خلطة البيت ٢٥٠ج", "price": 320, "tags": ["retail"], "image": "🫘", "modifiers": [{"name_en": "Grind", "type": "single", "options": [{"name_en": "Whole bean", "price": 0}, {"name_en": "Espresso", "price": 0}, {"name_en": "Filter", "price": 0}]}]},
+        {"id": "rt-single250", "name_en": "Single Origin 250g", "name_ar": "سنجل أوريجين ٢٥٠ج", "price": 420, "tags": ["retail"], "image": "🫘", "modifiers": [{"name_en": "Grind", "type": "single", "options": [{"name_en": "Whole bean", "price": 0}, {"name_en": "Espresso", "price": 0}, {"name_en": "Filter", "price": 0}]}]}
+      ]
+    }
+  ]
+}
