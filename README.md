@@ -74,6 +74,21 @@ Domain**. Railway uses the included `Procfile` / `railway.json`
 dashboard is never blank. Add a Railway Postgres later for persistence — the app picks up
 `DATABASE_URL` with no code change.
 
+## Design workflow (Figma MCP)
+
+The repo ships a project-scoped [`.mcp.json`](.mcp.json) that connects
+[Claude Code](https://claude.com/claude-code) to Figma's official MCP server over HTTP
+(`https://mcp.figma.com/mcp`) — the committed equivalent of:
+
+```bash
+claude mcp add --transport http figma https://mcp.figma.com/mcp
+```
+
+With this in place, Claude Code can read designs from Figma into code and push UI back into
+Figma without any per-machine setup. On first use Claude Code prompts to approve the
+project MCP server and to authenticate with Figma in the browser (OAuth — no token is stored
+in the repo).
+
 ## Status
 
 - **Built & runnable:** dayparted home, live menu + fast customization, cart, mock checkout
